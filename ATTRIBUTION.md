@@ -667,3 +667,10 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## CADCraft: `Plot...` (cadcraft#676)
+
+18 rows, one `Plot...` row in each of `ar`, `bs`, `cs`, `de`, `el`, `es`, `fr`, `hu`, `it`, `ka`, `ko`,
+`pt-br`, `ru`, `sv`, `tr`, `uk`, `vi` and `zh-hans` `cadcraft.tsv`, moved from `cadcraft#676` by @rangoDJ
+(AI-assisted). Each is that catalog's existing `Plot` translation, by the translators credited above,
+plus `...`; no wording is new. Not separately reviewed by native speakers.
