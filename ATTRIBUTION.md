@@ -670,7 +670,9 @@ an independent native speaker and await live RTL validation.
 
 ## CADCraft: `Plot...` (cadcraft#676)
 
-18 rows, one `Plot...` row in each of `ar`, `bs`, `cs`, `de`, `el`, `es`, `fr`, `hu`, `it`, `ka`, `ko`,
-`pt-br`, `ru`, `sv`, `tr`, `uk`, `vi` and `zh-hans` `cadcraft.tsv`, moved from `cadcraft#676` by @rangoDJ
-(AI-assisted). Each is that catalog's existing `Plot` translation, by the translators credited above,
-plus `...`; no wording is new. Not separately reviewed by native speakers.
+21 rows by @rangoDJ (AI-assisted), one `Plot...` row in each `cadcraft.tsv` that translates `Plot`: `ar`,
+`bn`, `bs`, `cs`, `de`, `el`, `es`, `fr`, `he`, `hu`, `it`, `ka`, `ko`, `pt-br`, `ru`, `sk`, `sv`, `tr`,
+`uk`, `vi` and `zh-hans`. 18 moved from `cadcraft#676`; `bn`, `he` and `sk` were added here. Each is that
+catalog's existing `Plot` translation, by the translators credited above, plus `...`. No wording is new,
+so the rows are not listed as Drafts, except `sk`, whose `Plot` row is itself a Draft. Not separately
+reviewed by native speakers.
